@@ -9,7 +9,7 @@ Welcome to my portfolio! My name is Gabrielle Apsay, and I am currently in my fo
 
 ## Related Courses
 
-Applied Multivariate Statistics, Multilevel and Mixed Modeling, Categorical Data Analysis, Distributed Computing, Database Systems, Mathematical Statistics, Mathematical Foundations of Data Science, Knowledge Discovery from Data, Estimation and Sampling Theory, Probability Theory, Data Structures, Applied Linear Models
+Applied Multivariate Statistics, Multilevel and Mixed Modeling, Categorical Data Analysis, Distributed Computing, Database Systems, Mathematical Statistics, Mathematical Foundations of Data Science, Knowledge Discovery from Data, Estimation and Sampling Theory, Probability Theory, Data Structures, Applied Linear Models, World Food Systems, Data Analysis in Political Science
 
 # Data Science Projects
 
