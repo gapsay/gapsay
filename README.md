@@ -17,9 +17,9 @@ Applied Multivariate Statistics, Multilevel and Mixed Modeling, Categorical Data
 
 This project is a multi-class classification problem attempting to predict wine vintages across 16 years (from 2000-2016) based off of wine review description. We used a combination of TF-IDF and logistic regression in order to achieve an accuracy of 32.9% across three regions.
 
-**Project Presentation:** [Predicting Wine Vintage](https://docs.google.com/presentation/d/1T3XXqQrPkClFQleDLetocZRCaqp5YEs5Wl6A-nikkQ4/edit?usp=sharing)
-
 **Project Paper:** [Predicting Wine Vintage](https://docs.google.com/document/d/1YfOb2qGmaB4riGq-X6aL2YU3XHSWoPzD3ozKL7GpT00/edit?usp=sharing)
+
+**Project Presentation:** [Predicting Wine Vintage](https://docs.google.com/presentation/d/1T3XXqQrPkClFQleDLetocZRCaqp5YEs5Wl6A-nikkQ4/edit?usp=sharing)
 
 ### Quick, Classify!: Recreating Google's "Quick Draw!"
 This project is an exploration of classification machine learning algorithms. We decided to recreate Google's QuickDraw! mini-game using Support Vector Machines and Convolutional Neural Networks in order to see if the models were able to correctly identify sketches given labels.. Our models were trained on three categories from Google's API data and was tested on a fourth category from sketches we collected from a survey.
